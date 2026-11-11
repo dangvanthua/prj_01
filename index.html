@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="用中文介绍越南春节文化：春节概况、节前准备、除夕与新年习俗、越南传统美食、北中南地区特色、现代春节生活与中文学习互动练习。">
+  <title>越南春节文化之旅｜探索越南传统农历新年</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== 顶部导航栏 ==================== -->
+  <header class="topbar">
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="navwrap">
+      <a class="brand" href="#home" data-i18n="nav.brand">🌸 越南春节文化之旅</a>
+
+      <nav class="nav" id="nav">
+        <div class="nav-dropdown">
+          <button type="button" class="nav-drop-btn" id="navDropBtn">
+            <span data-i18n="nav.culture">文化专题</span> <span class="drop-arrow">▾</span>
+          </button>
+          <div class="nav-drop-menu" id="navDropMenu">
+            <a href="#overview" data-i18n="nav.s1">01 · 春节概况</a>
+            <a href="#prepare" data-i18n="nav.s2">02 · 节前准备</a>
+            <a href="#customs" data-i18n="nav.s3">03 · 除夕与新年</a>
+            <a href="#food" data-i18n="nav.s4">04 · 春节美食</a>
+            <a href="#regions" data-i18n="nav.s5">05 · 地区特色</a>
+            <a href="#modern" data-i18n="nav.s6">06 · 现代春节</a>
+          </div>
+        </div>
+        <a href="#learn" data-i18n="nav.s7">中文学习</a>
+        <a href="#practice" data-i18n="nav.s8">练习专区</a>
+        <a href="#game" class="nav-highlight" data-i18n="nav.s9">🎮 互动游戏</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="语言切换">
+          <button type="button" class="lang-btn active" id="langZh" onclick="setLanguage('zh')">CN</button>
+          <button type="button" class="lang-btn" id="langVi" onclick="setLanguage('vi')">VI</button>
+        </div>
+        <button class="menu" id="menuBtn" aria-label="打开导航">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 页面主体 ==================== -->
+  <main id="home">
+
+    <!-- 首页横幅与越南春节倒计时 -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow" data-i18n="hero.eyebrow">越南传统民俗文化专题</div>
+        <h1 data-i18n="hero.title">越南春节文化之旅</h1>
+        <p data-i18n="hero.desc">从腊月祭灶到除夕团圆，从方形绿粽到南北年花，系统认识越南最隆重的传统农历新年。</p>
+
+        <div class="countdown-box" aria-live="polite">
+          <div class="countdown-title" id="cdTitle">距离下一届越南农历正月初一还有</div>
+          <div class="countdown-grid">
+            <div class="cd-item"><b id="cdDays">--</b><span data-i18n="cd.d">天</span></div>
+            <div class="cd-item"><b id="cdHours">--</b><span data-i18n="cd.h">时</span></div>
+            <div class="cd-item"><b id="cdMins">--</b><span data-i18n="cd.m">分</span></div>
+            <div class="cd-item"><b id="cdSecs">--</b><span data-i18n="cd.s">秒</span></div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="cta" href="#overview" data-i18n="hero.cta1">开始探索　↓</a>
+          <a class="cta cta-outline" href="#learn" data-i18n="hero.cta2">进入中文学习区</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第一部分：春节概况与文化意义 -->
+    <section class="container" id="overview">
+      <div class="intro">
+        <div class="kicker" data-i18n="s1.kicker">第一部分 · 春节概况</div>
+        <h2>
+          <span data-i18n="s1.title">越南春节概况与文化意义</span>
+          <button type="button" class="tts-btn" onclick="speakKey('s1.tts')" data-i18n="common.listen">🔊 朗读</button>
+        </h2>
+        <p data-i18n-html="s1.intro">越南农历新年是越南一年之中最隆重、最具代表性的传统节日。它源于稻作农耕文明，象征<span class="kw" data-kw="辞旧迎新">辞旧迎新</span>，也深刻承载着<span class="kw" data-kw="团圆">家庭团圆</span>、<span class="kw" data-kw="祭祖">敬祖感恩</span>与祈求新年平安顺遂的精神价值。</p>
+        <div class="py-line" data-i18n="s1.introPy">Yuènán nónglì xīnnián shì Yuènán yì nián zhī zhōng zuì lóngzhòng de chuántǒng jiérì, chéngzàizhe jiātíng tuányuán, jìngzǔ gǎn'ēn yǔ cí jiù yíng xīn de měihǎo yuànwàng.</div>
+
+        <div class="stats">
+          <div class="stat">
+            <b data-i18n="s1.stat1b">农历正月初一</b>
+            <span data-i18n="s1.stat1s">越南传统新年的第一天</span>
+          </div>
+          <div class="stat">
+            <b data-i18n="s1.stat2b">阖家团圆</b>
+            <span data-i18n="s1.stat2s">游子返乡与亲人相聚的核心时刻</span>
+          </div>
+          <div class="stat">
+            <b data-i18n="s1.stat3b">饮水思源</b>
+            <span data-i18n="s1.stat3s">祭拜祖先、感恩根源的民族传统</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 class="section-title" data-i18n="s1.h3a">越南春节在什么时候？</h3>
+          <p data-i18n-html="s1.pa">越南春节依照<span class="kw" data-kw="农历">农历</span>推算，通常落在公历一月下旬至二月中旬之间（因河内采用东七区时间，个别年份的正月初一可能与东八区相差一天）。同时，越南十二生肖中以温和灵巧的“猫”代替“兔”，设有独特的<span class="kw" data-kw="猫年">猫年</span>与水牛生肖，展现出鲜明的本土文化色彩。</p>
+          <div class="py-line" data-i18n="s1.paPy">Yuènán Chūnjié yīzhào nónglì tuīsuàn, tōngcháng luò zài gōnglì yīyuè xiàxún zhì èryuè zhōngxún zhījiān, shí'èr shēngxiāo zhōng yǒu dútè de māonián.</div>
+
+          <h3 class="section-title" data-i18n="s1.h3b">越南春节有哪些核心意义？</h3>
+          <ul class="list" data-i18n-html="s1.list">
+            <li><b>家庭团聚：</b>无论在外工作或求学，人们都会设法返乡，与家人共享岁末团年饭。</li>
+            <li><b>敬祖感恩：</b>清扫祭坛、敬献五果盘与传统佳肴，向历代祖先表达怀念与敬意。</li>
+            <li><b>祈福迎新：</b>告别旧岁烦恼，期盼新的一年风调雨顺、身体健康、学业与事业进步。</li>
+          </ul>
+        </div>
+        <figure class="img-frame">
+          <img class="feature-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ong_do_Van_Mieu.JPG/960px-Ong_do_Van_Mieu.JPG" alt="越南河内文庙新春书法先生挥毫祈福">
+          <figcaption class="img-caption" data-i18n="s1.cap">河内文庙新春期间，民众向传统书法先生求取吉祥春字</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 第二部分：春节前的准备 -->
+    <section class="section" id="prepare">
+      <div class="container">
+        <div class="intro">
+          <div class="kicker" data-i18n="s2.kicker">第二部分 · 节前准备</div>
+          <h2>
+            <span data-i18n="s2.title">越南家庭的节前准备</span>
+            <button type="button" class="tts-btn" onclick="speakKey('s2.tts')" data-i18n="common.listen">🔊 朗读</button>
+          </h2>
+          <p data-i18n-html="s2.intro">从农历腊月二十三<span class="kw" data-kw="祭灶神">祭灶神</span>开始，越南各地便进入热闹的迎春准备阶段。家家户户清扫庭院、擦拭祖先祭坛、逛春花市、采办<span class="kw" data-kw="年货">年货</span>并围炉包粽子。</p>
+          <div class="py-line" data-i18n="s2.introPy">Cóng nónglì làyuè èrshísān jì zàoshén kāishǐ, Yuènán jiājiāhùhù dǎsǎo fángwū, guàng chūnhuāshì, bàn niánhuò bìng bāo zòngzi.</div>
+        </div>
+
+        <div class="cards">
+          <article class="card interactive-card" onclick="openDetailModal('prep1')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Nguyen_lieu_banh_chung.jpg/960px-Nguyen_lieu_banh_chung.jpg" alt="越南家庭准备柊叶糯米绿豆包方粽">
+            <div class="card-body">
+              <span class="tag" data-i18n="s2.c1tag">腊月廿三至岁末</span>
+              <h3 data-i18n="s2.c1title">祭灶神、扫墓与包粽子</h3>
+              <p data-i18n="s2.c1desc">腊月二十三人们供奉鲤鱼送灶君上天禀报平安，随后前往先人墓地修整祭扫，并在除夕前围坐包方粽或圆筒粽，彻夜守火慢煮。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看词汇与例句 →</span>
+            </div>
+          </article>
+
+          <article class="card interactive-card" onclick="openDetailModal('prep2')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Hoa_%C4%91%C3%A0o.JPG/960px-Hoa_%C4%91%C3%A0o.JPG" alt="越南春节盛开的桃花">
+            <div class="card-body">
+              <span class="tag" data-i18n="s2.c2tag">打扫与年花装饰</span>
+              <h3 data-i18n="s2.c2title">整洁家居与桃花、黄梅、金桔</h3>
+              <p data-i18n="s2.c2desc">家家户户彻底清扫房屋与祭坛以迎祥纳福；北方家庭偏爱粉红桃花，南方家庭钟情五瓣黄梅花，许多人家还摆放硕果累累的金桔树。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看词汇与例句 →</span>
+            </div>
+          </article>
+
+          <article class="card interactive-card" onclick="openDetailModal('prep3')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/M%E1%BA%ABu_trang_tr%C3%AD_m%C3%A2m_hoa_qu%E1%BA%A3_ng%C3%A0y_T%E1%BA%BFt.jpg/960px-M%E1%BA%ABu_trang_tr%C3%AD_m%C3%A2m_hoa_qu%E1%BA%A3_ng%C3%A0y_T%E1%BA%BFt.jpg" alt="越南春节精心摆设的五果盘">
+            <div class="card-body">
+              <span class="tag" data-i18n="s2.c3tag">采办年货与祭品</span>
+              <h3 data-i18n="s2.c3title">赶春集与摆设五果盘</h3>
+              <p data-i18n="s2.c3desc">人们到热闹的春节集市选购蜜饯糖果、新衣、茶叶与年礼，并精心挑选五种寓意吉祥的鲜果摆成“五果盘”，供奉于祖先牌位前。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看词汇与例句 →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第三部分：除夕与新年习俗 -->
+    <section class="container" id="customs">
+      <div class="intro">
+        <div class="kicker" data-i18n="s3.kicker">第三部分 · 除夕与新年习俗</div>
+        <h2>
+          <span data-i18n="s3.title">除夕迎新与正月初一至初三习俗</span>
+          <button type="button" class="tts-btn" onclick="speakKey('s3.tts')" data-i18n="common.listen">🔊 朗读</button>
+        </h2>
+        <p data-i18n-html="s3.intro">从除夕下午的<span class="kw" data-kw="团年饭">岁末团年饭</span>到新年伊始的<span class="kw" data-kw="冲地">冲地</span>、<span class="kw" data-kw="拜年">拜年</span>与寺庙祈福，越南春节礼俗处处体现着孝亲敬老与崇尚和睦的传统美德。</p>
+        <div class="py-line" data-i18n="s3.introPy">Cóng chúxī xiàwǔ de suìmò tuánniánfàn dào xīnnián chōngdì, bàinián yǔ sìmiào qífú, tǐxiànzhe xiàoqīn jìnglǎo de chuántǒng měidé.</div>
+      </div>
+
+      <div class="two-col">
+        <figure class="img-frame">
+          <img class="feature-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Pho_Ong_Do_Xuan_At_mui_2015%2C_duong_pham_ngoc_thach-_nha_Van_hoa_thanh_nien_%2C_Saigon_vn_-_panoramio.jpg/960px-Pho_Ong_Do_Xuan_At_mui_2015%2C_duong_pham_ngoc_thach-_nha_Van_hoa_thanh_nien_%2C_Saigon_vn_-_panoramio.jpg" alt="胡志明市新春书法街节庆景象">
+          <figcaption class="img-caption" data-i18n="s3.cap">胡志明市新春文化街景：红金装点下的年节气氛与求字祈福人群</figcaption>
+        </figure>
+
+        <div>
+          <h3 class="section-title" data-i18n="s3.h3a">除夕下午与迎新之夜</h3>
+          <ul class="list" data-i18n-html="s3.lista">
+            <li><b>岁末祭祖与团年饭：</b>除夕午后或傍晚，全家人先虔诚上香恭请祖先回家过年，随后围坐共享丰盛的团年饭。</li>
+            <li><b>子时迎新祭礼：</b>新旧年交替之际，许多家庭在庭院与室内设案祈福，恭迎新岁神灵护佑家宅平安。</li>
+            <li><b>守岁与新春采禄：</b>人们观赏烟花守岁迎新，部分民众会在新年零时后采摘象征生机的新芽嫩枝，寓意“采春禄”带回好运。</li>
+          </ul>
+
+          <h3 class="section-title" data-i18n="s3.h3b">正月初一至初三传统礼俗</h3>
+          <ul class="list" data-i18n-html="s3.listb">
+            <li><b>新年“冲地”迎首客：</b>越南人相信正月初一第一位踏入家门的访客会影响全家一整年的运势，因此常邀请性情温和、家庭顺遂的亲友前来贺年。</li>
+            <li><b>初一拜父、初二拜母、初三拜师：</b>越南民间流传着“初一拜父方亲族，初二拜母方亲族，初三向老师贺年”的尊师重道传统。</li>
+            <li><b>派发利是红包与祝寿：</b>长辈给孩童派发<span class="kw" data-kw="利是红包">利是红包</span>祝愿健康聪慧，成年子女也向父母祖辈敬献红包祝贺长命百岁。</li>
+            <li><b>寺庙祈福与新春开笔：</b>人们前往寺庙或佛塔上香祈求国泰民安，学子与文人则在新年吉日动笔书写，祈愿学业精进。</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note" data-i18n="s3.note">文化提示：越南民间讲究正月初一至初三言谈和气、不轻易扫地出门（以免扫走财气），不同地区和家庭的具体仪式会因地方风俗而有所差异。</p>
+    </section>
+
+    <!-- 第四部分：越南春节传统美食 -->
+    <section class="section" id="food">
+      <div class="container">
+        <div class="intro">
+          <div class="kicker" data-i18n="s4.kicker">第四部分 · 春节传统美食</div>
+          <h2>
+            <span data-i18n="s4.title">越南春节代表性美食与寓意</span>
+            <button type="button" class="tts-btn" onclick="speakKey('s4.tts')" data-i18n="common.listen">🔊 朗读</button>
+          </h2>
+          <p data-i18n-html="s4.intro">越南春节饮食既讲究色香味的调和，更寄托着五谷丰登、孝敬先人与苦尽甘来的文化哲理。北方与南方家庭各有特色年菜。</p>
+          <div class="py-line" data-i18n="s4.introPy">Yuènán Chūnjié yǐnshí jìtuōzhe wǔgǔ fēngdēng, xiàojìng xiānrén yǔ kǔjìn gānlái de wénhuà yùyì.</div>
+        </div>
+
+        <div class="food-grid">
+          <article class="food interactive-card" onclick="openDetailModal('food1')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Banh_chung_vuong.jpg/960px-Banh_chung_vuong.jpg" alt="翠绿柊叶包裹的越南传统方粽">
+            <div>
+              <h3 data-i18n="s4.f1title">越南方粽</h3>
+              <p data-i18n-html="s4.f1desc">北方最具代表性的春节主食，以翠绿<span class="kw" data-kw="柊叶">柊叶</span>包裹糯米、去皮绿豆和五花肉，扎成四方造型，象征广袤大地与对祖先养育之恩的感念。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看食材词汇与例句 →</span>
+            </div>
+          </article>
+
+          <article class="food interactive-card" onclick="openDetailModal('food2')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Banh_tet.jpg" alt="香蕉叶包裹的越南圆筒粽切片">
+            <div>
+              <h3 data-i18n="s4.f2title">越南圆筒粽</h3>
+              <p data-i18n-html="s4.f2desc">盛行于越南中部与南部，采用柔韧的香蕉叶卷成修长圆柱形，既有绿豆猪肉咸馅，也有椰香芭蕉或紫米甜馅，切开如圆月般象征团圆美满。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看食材词汇与例句 →</span>
+            </div>
+          </article>
+
+          <article class="food interactive-card" onclick="openDetailModal('food3')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Th%E1%BB%8Bt_kho_T%C3%A0u.jpg/960px-Th%E1%BB%8Bt_kho_T%C3%A0u.jpg" alt="越南南方春节传统菜肴椰汁卤肉炖鸭蛋">
+            <div>
+              <h3 data-i18n="s4.f3title">南北特色年菜</h3>
+              <p data-i18n-html="s4.f3desc">北方年席常见晶莹肉冻、越式扎肉、竹笋汤与解腻的腌葱头；南方家庭则少不了<span class="kw" data-kw="椰汁卤肉">椰汁卤肉炖鸭蛋</span>、寓意“苦尽甘来”的<span class="kw" data-kw="苦瓜酿肉汤">苦瓜酿肉汤</span>与爽脆腌荞头。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看食材词汇与例句 →</span>
+            </div>
+          </article>
+
+          <article class="food interactive-card" onclick="openDetailModal('food4')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/M%E1%BB%A9t_t%E1%BA%BFt_2016.jpg/960px-M%E1%BB%A9t_t%E1%BA%BFt_2016.jpg" alt="越南春节待客的五色蜜饯果盘">
+            <div>
+              <h3 data-i18n="s4.f4title">五果盘与春节蜜饯</h3>
+              <p data-i18n-html="s4.f4desc">祭坛上供奉色彩缤纷的<span class="kw" data-kw="五果盘">五果盘</span>寄托五福临门；客厅茶几则摆满椰丝糖、姜片糖、糖莲子与红瓜子等传统蜜饯，配清茶热情款待拜年宾客。</p>
+              <span class="card-more" data-i18n="common.more">🔍 查看食材词汇与例句 →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第五部分：北中南地区特色 -->
+    <section class="container" id="regions">
+      <div class="intro">
+        <div class="kicker" data-i18n="s5.kicker">第五部分 · 北中南地区特色</div>
+        <h2>
+          <span data-i18n="s5.title">越南北部、中部与南部的春节风情</span>
+          <button type="button" class="tts-btn" onclick="speakKey('s5.tts')" data-i18n="common.listen">🔊 朗读</button>
+        </h2>
+        <p data-i18n="s5.intro">越南地形狭长，南北气候迥异。各地在共享团圆祭祖精神的同时，在年花选择、五果盘搭配和节庆饮食上展现出鲜明的地域魅力。</p>
+        <div class="py-line" data-i18n="s5.introPy">Yuènán dìxíng xiácháng, nánběi qìhòu jiǒngyì, zài niánhuā, wǔguǒpán hé yǐnshí shàng gè jù dìqū tèsè.</div>
+      </div>
+
+      <div class="cards">
+        <article class="region interactive-card" onclick="openDetailModal('reg1')">
+          <small data-i18n="s5.r1sub">越南北部地区</small>
+          <h3 data-i18n="s5.r1title">绯红桃花与方粽年席</h3>
+          <p data-i18n-html="s5.r1desc">北方新春常伴微寒细雨，家家偏爱摆放粉红或绛红<span class="kw" data-kw="桃花">桃花</span>及金桔盆栽。五果盘多以一梳青香蕉托起金黄柚子，年席讲究四碗四碟或六碗六碟，方粽与肉冻最具代表性。</p>
+          <span class="card-more" data-i18n="common.more">🔍 查看北方春节详情 →</span>
+        </article>
+
+        <article class="region interactive-card" onclick="openDetailModal('reg2')">
+          <small data-i18n="s5.r2sub">越南中部地区</small>
+          <h3 data-i18n="s5.r2title">古都礼韵与精致腌菜</h3>
+          <p data-i18n="s5.r2desc">中部地区承袭顺化古都的雅致传统，宗祠与家庙祭祖礼仪尤为庄重。节庆餐桌常见紧实耐存的圆筒粽、鱼露浸猪肉、什锦腌菜及多款精巧宫廷风味糕点。</p>
+          <span class="card-more" data-i18n="common.more">🔍 查看中部春节详情 →</span>
+        </article>
+
+        <article class="region interactive-card" onclick="openDetailModal('reg3')">
+          <small data-i18n="s5.r3sub">越南南部地区</small>
+          <h3 data-i18n="s5.r3title">灿烂黄梅与谐音五果</h3>
+          <p data-i18n-html="s5.r3desc">南方春节阳光明媚温暖，盛开的五瓣<span class="kw" data-kw="黄梅花">黄梅花</span>象征富贵吉祥。许多家庭依越语谐音选用番荔枝、椰子、木瓜和芒果摆设五果盘，寓意“祈求衣食丰足够用”，花街游人如织。</p>
+          <span class="card-more" data-i18n="common.more">🔍 查看南方春节详情 →</span>
+        </article>
+      </div>
+
+      <p class="note" data-i18n="s5.note">客观说明：上述地域特点为较具代表性的民间传统，并非绝对界限。随着当代交通便利与南北家庭通婚交融，在胡志明市也能欣赏北方空运桃花，河内家庭也常品尝南方风味年点。</p>
+    </section>
+
+    <!-- 第六部分：现代春节生活 -->
+    <section class="section" id="modern">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <div class="kicker" data-i18n="s6.kicker">第六部分 · 现代春节生活</div>
+            <h2 class="section-title">
+              <span data-i18n="s6.title">当代越南人的春节新风貌</span>
+              <button type="button" class="tts-btn" onclick="speakKey('s6.tts')" data-i18n="common.listen">🔊 朗读</button>
+            </h2>
+            <p data-i18n-html="s6.intro">随着现代城市生活与数字科技的发展，越南人庆祝春节的方式更加多元便捷，但重视亲情与珍视文化根脉的精神内核始终未变。</p>
+            <div class="py-line" data-i18n="s6.introPy">Suízhe xiàndài shēnghuó de fāzhǎn, Yuènán rén qìngzhù Chūnjié de fāngshì gèngjiā duōyuán, dàn jiātíng tuányuán de héxīn shǐzhōng wèibiàn.</div>
+
+            <ul class="list" data-i18n-html="s6.list">
+              <li><b>浩荡春节返乡潮：</b>每年腊月下旬，大批在大城市打拼的青年与学子乘火车、客车或飞机返乡，只为赶上除夕团年饭。</li>
+              <li><b>云端拜年与电子红包：</b>人们通过视频通话向远在异乡或海外的亲友拜年，并用手机发送富有创意的电子利是红包。</li>
+              <li><b>穿传统奥黛拍照打卡：</b>越来越多越南青年身着鲜艳的传统服饰<span class="kw" data-kw="奥黛">奥黛</span>，相约春花市、阮惠花街或古寺拍摄新春纪念照。</li>
+              <li><b>先团聚后短途春游：</b>许多家庭在正月初一完成祭祖与拜年礼仪后，会在假期后半段安排海滨或高原短途家庭旅行。</li>
+            </ul>
+            <p class="note" data-i18n="s6.note">无论传播媒介如何演变，归家团聚、缅怀先人与期许美好新生活，依然是越南春节最温暖的文化底色。</p>
+          </div>
+
+          <figure class="img-frame">
+            <img class="feature-img" src="https://upload.wikimedia.org/wikipedia/commons/e/ee/AO_DAI_TET_2014.01.04_-_EP_3.jpg" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/8/8d/Ch%E1%BB%A3_hoa_t%E1%BA%BFt.jpg'" alt="身穿越南传统服饰奥黛欢度新春的青年">
+            <figcaption class="img-caption" data-i18n="s6.cap">当代越南青年喜爱身穿传统奥黛走进春花街巷，展现传统与现代交融之美</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第七部分：中文学习区 -->
+    <section class="container" id="learn">
+      <div class="intro">
+        <div class="kicker" data-i18n="s7.kicker">第七部分 · 中文学习区</div>
+        <h2 data-i18n="s7.title">越南春节文化中文词汇与互动学习</h2>
+        <p data-i18n="s7.intro">系统整理越南春节专有文化词汇、标准汉语拼音、释义与实用例句，支持语音朗读、三维闪卡记忆与新春利是祝福互动。</p>
+      </div>
+
+      <!-- 词汇学习工具栏 -->
+      <div class="learn-toolbar">
+        <div class="filter-group" id="vocabViewSwitch">
+          <button type="button" class="filter-btn active" id="viewTableBtn" onclick="switchVocabView('table')" data-i18n="s7.viewTable">📋 词汇表模式</button>
+          <button type="button" class="filter-btn" id="viewCardBtn" onclick="switchVocabView('card')" data-i18n="s7.viewCard">🗂️ 三维闪卡模式</button>
+        </div>
+
+        <div class="filter-group" id="vocabCatFilters"></div>
+
+        <div class="filter-group">
+          <button type="button" class="tool-pill" id="btnPinyin" onclick="togglePinyin()" data-i18n="bar.pinyin">拼音标注</button>
+          <button type="button" class="tool-pill" id="btnSpeed" onclick="toggleSpeechRate()" data-i18n="bar.speedNormal">🔈 正常语速</button>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <input type="search" class="search-input" id="vocabSearch" oninput="renderVocab()" placeholder="搜索词语或拼音……">
+          <span class="mastery-stat" id="masteryStat">已掌握：0 / 20</span>
+        </div>
+      </div>
+
+      <!-- 词汇表模式 -->
+      <div id="vocabTableWrap">
+        <!-- Dạng bảng biểu cho máy tính (Desktop Table) -->
+        <div class="vocab-desktop-wrap">
+          <table class="vocab">
+            <thead>
+              <tr id="vocabThead">
+                <th>中文词语</th>
+                <th>汉语拼音</th>
+                <th>文化释义</th>
+                <th>实用例句与发音</th>
+                <th>学习状态</th>
+              </tr>
+            </thead>
+            <tbody id="vocabTbody"></tbody>
+          </table>
+        </div>
+
+        <!-- Dạng thẻ danh sách cho di động (Mobile Cards - Trực quan, không cần cuộn ngang) -->
+        <div class="vocab-mobile-list" id="vocabMobileList"></div>
+      </div>
+
+      <!-- 3D 闪卡记忆模式 -->
+      <div class="flashcard-panel" id="flashcardPanel">
+        <div class="fc-stage">
+          <div class="fc-card" id="fcCard" onclick="flipFlashcard()">
+            <div class="fc-face fc-front">
+              <span class="tag" id="fcCat">传统习俗</span>
+              <div class="fc-word" id="fcWord">越南春节</div>
+              <button type="button" class="tts-btn" onclick="event.stopPropagation(); speakCurrentCard(false)" data-i18n="s7.speakWord">🔊 词语发音</button>
+              <div class="fc-hint" data-i18n="s7.flipHint">点击卡片翻转查看拼音、释义与例句</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="fc-py" id="fcPy">Yuènán Chūnjié</div>
+              <div class="fc-meaning" id="fcMeaning">越南最重要的传统农历新年节日</div>
+              <div class="fc-sentence" id="fcSentence">越南春节是全家人团聚和祭拜祖先的重要节日。</div>
+              <button type="button" class="tts-btn" style="margin-top:10px" onclick="event.stopPropagation(); speakCurrentCard(true)" data-i18n="s7.speakSent">🔊 朗读例句</button>
+            </div>
+          </div>
+        </div>
+        <div class="fc-controls">
+          <button type="button" class="tool-pill" onclick="moveFlashcard(-1)" data-i18n="s7.prevCard">← 上一词</button>
+          <span id="fcIndex" style="font-size:13px;font-weight:700;color:var(--deep)">1 / 20</span>
+          <button type="button" class="tool-pill" onclick="moveFlashcard(1)" data-i18n="s7.nextCard">下一词 →</button>
+          <button type="button" class="tool-pill" onclick="shuffleFlashcards()" data-i18n="s7.shuffle">🔀 随机抽卡</button>
+          <button type="button" class="tool-pill" id="fcMarkBtn" onclick="toggleCurrentCardLearned()">✓ 标记已掌握</button>
+        </div>
+      </div>
+
+      <!-- 新春利是红包互动 -->
+      <div class="hongbao-section" id="hongbaoArea">
+        <h3 class="section-title" style="text-align:center" data-i18n="hb.title">抽取越南新春利是 · 学说中文吉祥祝福语</h3>
+        <div class="hongbao-box">
+          <div class="hb-envelope" id="hbEnvelope" onclick="drawHongbao()">
+            <div class="hb-seal">福</div>
+            <div style="font-weight:800;font-size:17px;color:#ffe6ab" data-i18n="hb.envTitle">新春利是红包</div>
+            <div style="font-size:12.5px;color:#f8d9b0;margin-top:4px" data-i18n="hb.envSub">点击红包抽取吉祥祝福</div>
+          </div>
+          <div class="hb-result-card">
+            <span class="tag" id="hbTarget">长辈与全家适用</span>
+            <div class="hb-idiom" id="hbIdiom">阖家平安 · 万事如意</div>
+            <div class="hb-py" id="hbPy">Héjiā píng'ān · Wànshì rúyì</div>
+            <div class="hb-meaning" id="hbMeaning">祝愿全家人平安健康，一切事情都顺心如意。</div>
+            <div class="hb-greet" id="hbGreet">实用拜年句：祝爷爷奶奶新春快乐，身体健康，阖家平安！</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button type="button" class="tool-pill" onclick="speakHongbao()" data-i18n="hb.listen">🔊 听拜年发音</button>
+              <button type="button" class="tool-pill" id="hbCopyBtn" onclick="copyHongbao()" data-i18n="hb.copy">📋 复制祝福语</button>
+              <button type="button" class="tool-pill hongbao-trigger" onclick="drawHongbao()" data-i18n="hb.again">🎲 再抽一封</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 基础知识小测验 (8题) -->
+      <h3 class="section-title" style="text-align:center;margin-top:50px" data-i18n="quiz.title">越南春节文化基础知识小测验</h3>
+      <div class="quiz" id="basicQuiz">
+        <p style="color:var(--muted);margin-top:0" data-i18n="quiz.desc">完成以下八道选择题，检验你对越南春节传统习俗、饮食与地域文化的掌握程度。</p>
+        <div id="basicQuizQuestions"></div>
+        <div class="quiz-actions">
+          <button type="button" class="action" onclick="gradeBasic()" data-i18n="quiz.submit">提交答案</button>
+          <button type="button" class="action secondary-btn" onclick="resetBasic()" data-i18n="quiz.reset">重新作答</button>
+        </div>
+        <div class="practice-result" id="basic-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 第八部分：综合练习专区 -->
+    <section class="section" id="practice">
+      <div class="container">
+        <div class="intro">
+          <div class="kicker" data-i18n="s8.kicker">第八部分 · 综合练习专区</div>
+          <h2 data-i18n="s8.title">越南春节中文表达综合练习</h2>
+          <p data-i18n="s8.intro">通过选词填空、文化判断、词语释义配对与句子理解四类题型，全面巩固越南春节主题中文表达。提交后可查看逐题批改结果。</p>
+        </div>
+
+        <div class="practice-grid" id="practiceGrid"></div>
+
+        <div class="practice-actions">
+          <button type="button" class="action" onclick="gradePractice()" data-i18n="s8.submit">提交全部练习</button>
+          <button type="button" class="action secondary-btn" onclick="resetPractice()" data-i18n="s8.reset">清空重做</button>
+          <div class="practice-result" id="practice-result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第九部分：课堂互动展示 · 翻牌猜图游戏 -->
+    <section class="section" id="game">
+      <div class="container">
+        <div class="intro">
+          <div class="kicker" data-i18n="s9.kicker">第九部分 · 课堂互动展示</div>
+          <h2 data-i18n="s9.title">翻牌猜图 · 揭秘越南春节</h2>
+          <p data-i18n="s9.intro">专为课堂展示设计的互动游戏：挑选任意数字方块回答中文问题，答对即可揭开一角！谁先猜出神秘全景并说出中文名称即获胜！</p>
+        </div>
+
+        <div class="game-wrap">
+          <div class="game-header">
+            <span class="game-round-badge" id="gameRoundBadge">第 1 轮 / 共 3 轮</span>
+            <div style="display:flex;gap:8px">
+              <button type="button" class="tool-pill active" id="btnRound0" onclick="switchGameRound(0)">第 1 关</button>
+              <button type="button" class="tool-pill" id="btnRound1" onclick="switchGameRound(1)">第 2 关</button>
+              <button type="button" class="tool-pill" id="btnRound2" onclick="switchGameRound(2)">第 3 关</button>
+            </div>
+          </div>
+
+          <div class="game-stage">
+            <img class="game-img" id="gameSecretImg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Banh_chung_vuong.jpg/960px-Banh_chung_vuong.jpg" alt="神秘背景">
+            <div class="game-grid">
+              <div class="game-tile" id="tile_0" onclick="clickTile(0)">
+                <div class="game-tile-num">1</div>
+                <div class="game-tile-lbl" data-i18n="game.click">点击答题揭秘</div>
+              </div>
+              <div class="game-tile" id="tile_1" onclick="clickTile(1)">
+                <div class="game-tile-num">2</div>
+                <div class="game-tile-lbl" data-i18n="game.click">点击答题揭秘</div>
+              </div>
+              <div class="game-tile" id="tile_2" onclick="clickTile(2)">
+                <div class="game-tile-num">3</div>
+                <div class="game-tile-lbl" data-i18n="game.click">点击答题揭秘</div>
+              </div>
+              <div class="game-tile" id="tile_3" onclick="clickTile(3)">
+                <div class="game-tile-num">4</div>
+                <div class="game-tile-lbl" data-i18n="game.click">点击答题揭秘</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-status-bar">
+            <div class="game-status-text" id="gameStatusText" data-i18n="game.prompt">请在上方选择一个数字方块，开始回答问题！</div>
+            <div class="game-actions-bar">
+              <button type="button" class="action gold-action" style="margin-top:0" onclick="revealGameAnswer()" data-i18n="game.guess">💡 揭晓答案</button>
+              <button type="button" class="action secondary-btn" style="margin-top:0" onclick="resetCurrentGameRound()" data-i18n="game.reset">🔄 重新开始</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand" data-i18n="footer.brand">🌸 越南春节文化之旅</div>
+      <p data-i18n="footer.blessing">恭祝大家新春愉快 · 阖家平安 · 万事如意！</p>
+    </div>
+  </footer>
+
+  <!-- 返回顶部 -->
+  <a class="backtop" id="backTop" href="#home" aria-label="返回顶部">↑</a>
+
+  <!-- 浮动文化词典小卡片 -->
+  <div class="kw-popover" id="kwPopover" role="dialog" aria-label="文化词典">
+    <div class="kw-pop-head">
+      <div>
+        <span class="kw-pop-word" id="kwWord">辞旧迎新</span>
+        <button type="button" class="tts-btn" id="kwSpeakBtn">🔊</button>
+      </div>
+      <button type="button" class="kw-pop-close" onclick="closeKwPopover()" aria-label="关闭">×</button>
+    </div>
+    <div class="kw-pop-py" id="kwPy">cí jiù yíng xīn</div>
+    <div class="kw-pop-meaning" id="kwMeaning">告别旧的一年，迎接新的一年。</div>
+    <div class="kw-pop-ex" id="kwEx">例句：越南家庭在春节前打扫房屋，寓意辞旧迎新。</div>
+  </div>
+
+  <!-- 翻牌猜图答题弹窗 -->
+  <div class="modal-backdrop" id="gameModal" onclick="if(event.target===this)closeGameModal()">
+    <div class="modal-card game-modal-card" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle">
+      <div class="modal-head">
+        <h3 id="gameModalTitle">拼图问题</h3>
+        <button type="button" class="modal-close" onclick="closeGameModal()" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="gameModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 卡片详情与口语表达弹窗 -->
+  <div class="modal-backdrop" id="detailModal" onclick="if(event.target===this)closeDetailModal()">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">文化详情</h3>
+        <button type="button" class="modal-close" onclick="closeDetailModal()" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
