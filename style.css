@@ -292,14 +292,14 @@ a {
 
 /* ==================== 首页横幅 (Hero) ==================== */
 .hero {
-  min-height: 530px;
+  min-height: 550px;
   display: grid;
   place-items: center;
   text-align: center;
   color: white;
-  padding: 68px 20px;
-  background: linear-gradient(112deg, rgba(74, 8, 19, 0.84), rgba(125, 24, 35, 0.62)),
-    url('https://upload.wikimedia.org/wikipedia/commons/8/8d/Ch%E1%BB%A3_hoa_t%E1%BA%BFt.jpg') center/cover;
+  padding: 72px 20px;
+  background: linear-gradient(115deg, rgba(64, 7, 16, 0.74), rgba(108, 18, 29, 0.56)),
+    url('images/hero-tet-bg.jpg') center/cover no-repeat;
 }
 
 .hero-inner {
@@ -1405,6 +1405,55 @@ footer {
   margin-bottom: 6px;
 }
 
+.footer-credit {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #d9b8a3;
+  opacity: 0.92;
+}
+
+/* Văn hóa proverb / câu đối nổi bật trong bài */
+.proverb-banner {
+  margin: 22px 0 8px;
+  background: linear-gradient(135deg, #fff5e3, #ffebd0);
+  border: 1px solid #e6c696;
+  border-left: 5px solid var(--red);
+  border-radius: 12px;
+  padding: 14px 18px;
+  color: var(--deep);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.proverb-banner b {
+  color: var(--red);
+}
+
+/* 4 ô điều kiêng kỵ / lưu ý văn hóa */
+.taboo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.taboo-card {
+  background: #fff9ef;
+  border: 1px solid #ebd5b7;
+  border-radius: 13px;
+  padding: 13px 15px;
+  font-size: 13px;
+  color: #5b493f;
+  line-height: 1.55;
+}
+
+.taboo-card strong {
+  display: block;
+  color: var(--deep);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
 footer p {
   margin: 5px 0;
   font-size: 13.5px;
@@ -1486,15 +1535,472 @@ footer p {
   75% { transform: rotate(-3deg); }
 }
 
-/* ==================== 翻牌猜图互动游戏基础样式 (Base Game Styles) ==================== */
-.game-wrap {
-  max-width: 800px;
-  margin: 0 auto;
+/* ==================== 新增详情块：时间轴、活动对照、14道年菜、三地对比、现代平衡、越中对比 ==================== */
+.sub-block {
+  margin-top: 38px;
+}
+
+.sub-block-head {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+
+.sub-block-head h3 {
+  font-size: 22px;
+  color: var(--deep);
+  margin: 0 0 6px;
+}
+
+.sub-block-head p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.center-filters {
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+/* 1. 越南春节时间轴 */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.tl-card {
   background: var(--white);
   border: 1px solid #efdfca;
+  border-top: 3.5px solid var(--red);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 5px 16px rgba(91, 50, 16, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tl-date {
+  display: inline-block;
+  align-self: flex-start;
+  background: #fff0d6;
+  color: #8b3b14;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 16px;
+}
+
+.tl-card h4 {
+  margin: 2px 0 0;
+  font-size: 16.5px;
+  color: var(--deep);
+}
+
+.tl-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: #605148;
+  line-height: 1.65;
+}
+
+/* 2. 节前准备详细步骤 */
+.prep-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.prep-step-card {
+  background: #fffdf9;
+  border: 1px dashed #dfbe93;
+  border-radius: 14px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.prep-step-num {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--red);
+  letter-spacing: 0.6px;
+}
+
+.prep-step-card h4 {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--deep);
+}
+
+.prep-step-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* 3. 十二大传统活动双语网格 */
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.act-card {
+  background: var(--white);
+  border: 1px solid #efdfca;
+  border-radius: 14px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 4px 14px rgba(91, 50, 16, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.act-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+}
+
+.act-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.act-phase {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 14px;
+  background: #fff1d9;
+  color: #884716;
+}
+
+.act-zh {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--deep);
+  line-height: 1.35;
+}
+
+.act-py {
+  font-size: 12.5px;
+  color: var(--red);
+  font-weight: 600;
+}
+
+.act-vi {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.act-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-top: 2px;
+}
+
+/* 4. 十四道传统年菜双语菜单 */
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.dish-card {
+  background: var(--white);
+  border: 1px solid #efdfca;
+  border-left: 4px solid var(--gold);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: 0 4px 14px rgba(91, 50, 16, 0.04);
+}
+
+.dish-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.dish-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+}
+
+.dish-zh {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--deep);
+}
+
+.dish-vi {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.dish-py {
+  font-size: 12.5px;
+  color: var(--red);
+  font-weight: 600;
+}
+
+.dish-region {
+  font-size: 11px;
+  font-weight: 700;
+  background: #f5ede2;
+  color: #6d4732;
+  padding: 2px 9px;
+  border-radius: 14px;
+  white-space: nowrap;
+}
+
+.dish-desc {
+  font-size: 13px;
+  color: #5e5048;
+  line-height: 1.55;
+}
+
+/* 5. 三地详细列表与对比矩阵 */
+.region-meta {
+  margin: 12px 0 6px;
+  padding: 10px 12px 10px 26px;
+  background: #fff9ef;
+  border-radius: 10px;
+  border: 1px solid #f0dfc8;
+  font-size: 13px;
+  color: #594a42;
+}
+
+.region-meta li {
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+.region-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #efdfca;
+  box-shadow: 0 5px 18px rgba(91, 50, 16, 0.05);
+}
+
+.region-matrix-table th,
+.region-matrix-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f0e4d5;
+  text-align: left;
+  font-size: 13.5px;
+  vertical-align: top;
+}
+
+.region-matrix-table th {
+  background: #7c1824;
+  color: #fff6e6;
+  font-weight: 700;
+}
+
+.region-matrix-table td:first-child {
+  font-weight: 700;
+  color: var(--deep);
+  background: #fffaf2;
+  width: 15%;
+  white-space: nowrap;
+}
+
+.region-matrix-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 14px;
+}
+
+/* 6. 现代春节：变与不变卡片 */
+.modern-balance {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.balance-card {
+  background: var(--white);
+  border: 1px solid #efdfca;
+  border-radius: 15px;
+  padding: 18px 20px;
+}
+
+.balance-new {
+  border-top: 4px solid var(--gold);
+}
+
+.balance-core {
+  border-top: 4px solid var(--red);
+}
+
+.balance-card h4 {
+  margin: 0 0 8px;
+  color: var(--deep);
+  font-size: 17px;
+}
+
+.balance-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #5e5048;
+  line-height: 1.65;
+}
+
+/* 7. 第九部分：越中春节文化对比 */
+.compare-section {
+  background: linear-gradient(180deg, #fff6e6 0%, #fffaf2 100%);
+}
+
+.compare-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cmp-hl-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px 22px;
+  border: 1px solid #efdfca;
+  box-shadow: 0 6px 20px rgba(91, 50, 16, 0.06);
+}
+
+.cmp-hl-same {
+  border-top: 4px solid var(--green);
+}
+
+.cmp-hl-diff {
+  border-top: 4px solid var(--red);
+}
+
+.cmp-hl-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 10px;
   border-radius: 20px;
+  background: #fff1d9;
+  color: var(--deep);
+  margin-bottom: 8px;
+}
+
+.cmp-hl-card h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  color: var(--deep);
+}
+
+.cmp-hl-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #5d4f46;
+  line-height: 1.65;
+}
+
+.compare-desktop-wrap {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1.5px solid #e8d2b2;
+  background: var(--white);
+  box-shadow: 0 10px 28px rgba(91, 50, 16, 0.07);
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 15px 18px;
+  text-align: left;
+  border-bottom: 1px solid #f0e3d2;
+  vertical-align: top;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.compare-table th {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.compare-table th:nth-child(1) {
+  background: #6c131e;
+  width: 17%;
+}
+
+.compare-table th:nth-child(2) {
+  background: #a31c29;
+  width: 41.5%;
+}
+
+.compare-table th:nth-child(3) {
+  background: #7c1824;
+  width: 41.5%;
+}
+
+.compare-table td:nth-child(1) {
+  font-weight: 800;
+  color: var(--deep);
+  background: #fff8ec;
+  border-right: 1px solid #f0e3d2;
+}
+
+.compare-table td:nth-child(2) {
+  border-right: 1px solid #f3e8d9;
+}
+
+.compare-table tbody tr:hover td {
+  background: #fffcf6;
+}
+
+.compare-table tbody tr:hover td:nth-child(1) {
+  background: #fff2db;
+}
+
+.cmp-item-icon {
+  margin-right: 6px;
+}
+
+.compare-mobile-list {
+  display: none;
+}
+
+/* ==================== 翻牌猜图互动游戏样式 (Upgraded Seamless 6-Tile Game) ==================== */
+.game-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1.5px solid #ebcfa7;
+  border-radius: 22px;
   padding: 24px;
-  box-shadow: 0 10px 30px rgba(91, 50, 16, 0.08);
+  box-shadow: 0 12px 34px rgba(91, 50, 16, 0.09);
 }
 
 .game-header {
@@ -1504,6 +2010,13 @@ footer p {
   flex-wrap: wrap;
   gap: 12px;
   margin-bottom: 16px;
+}
+
+.game-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .game-round-badge {
@@ -1516,66 +2029,120 @@ footer p {
   padding: 4px 14px;
 }
 
+.game-progress-pill {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green);
+  background: #edf6ee;
+  border: 1px solid #c5e0c7;
+  border-radius: 20px;
+  padding: 4px 12px;
+}
+
+.game-round-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
 .game-stage {
   position: relative;
   width: 100%;
-  height: 420px;
+  aspect-ratio: 16 / 9;
+  min-height: 260px;
+  max-height: 460px;
   border-radius: 16px;
   overflow: hidden;
-  border: 2px solid var(--gold);
-  background: #2b0409;
-  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--gold);
+  background: #4e0b14;
+  box-shadow: 0 8px 24px rgba(58, 10, 16, 0.18);
+  isolation: isolate;
 }
 
 .game-img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  z-index: 1;
+  user-select: none;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.2s ease;
 }
 
+/* 图片严格隐藏态：0 块翻开或切换关卡时完全不可见 */
+.game-img.is-hidden {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: none !important;
+}
+
+/* 零缝隙全覆盖网格：inset:-2px + gap:0 + 不透明 outline 杜绝任何像素漏图 */
 .game-grid {
   position: absolute;
-  inset: 0;
+  inset: -2px;
+  z-index: 5;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 4px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 0;
 }
 
 .game-tile {
-  background: linear-gradient(135deg, #a91f2c, #741521);
-  border: 2px solid #e8bd63;
+  position: relative;
+  margin: 0;
+  border: none;
+  background: linear-gradient(145deg, #ad202e 0%, #7d1522 58%, #5e0e19 100%);
+  outline: 1.5px solid #7d1522;
+  box-shadow: inset 0 0 0 1px rgba(232, 189, 99, 0.72), inset 0 0 26px rgba(42, 4, 9, 0.35);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   color: #ffe3a0;
-  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.45s ease;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
   user-select: none;
+  overflow: hidden;
+}
+
+.game-tile::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed rgba(232, 189, 99, 0.34);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.game-grid.no-anim .game-tile {
+  transition: none !important;
 }
 
 .game-tile:hover:not(.revealed) {
-  background: linear-gradient(135deg, #be2635, #881a27);
-  box-shadow: inset 0 0 15px rgba(232, 189, 99, 0.4);
+  background: linear-gradient(145deg, #c22837 0%, #8f1a28 58%, #6d121e 100%);
+  box-shadow: inset 0 0 0 1.5px #f5d282, inset 0 0 20px rgba(232, 189, 99, 0.28);
 }
 
 .game-tile.revealed {
   opacity: 0;
+  outline-color: transparent;
   pointer-events: none;
-  transform: scale(0.7) rotateY(90deg);
+  transform: scale(0.84) rotateY(85deg);
 }
 
 .game-tile-num {
-  font-size: 42px;
+  font-size: 40px;
   font-weight: 900;
   line-height: 1;
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
 .game-tile-lbl {
-  font-size: 13px;
+  font-size: 12.5px;
   color: #fff2d6;
   margin-top: 6px;
   font-weight: 600;
@@ -1583,7 +2150,7 @@ footer p {
 
 .game-status-bar {
   margin-top: 16px;
-  padding: 12px 16px;
+  padding: 13px 16px;
   background: var(--cream);
   border: 1px solid #ebd8be;
   border-radius: 12px;
@@ -1598,12 +2165,23 @@ footer p {
   font-size: 14px;
   font-weight: 700;
   color: var(--deep);
+  flex: 1;
+  min-width: 220px;
 }
 
 .game-actions-bar {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+button.action.guess-action {
+  background: #2f6b3c;
+}
+
+button.action.gold-action {
+  background: #c68d2c;
+  color: #fff;
 }
 
 .game-opt-btn {
@@ -1682,13 +2260,22 @@ footer p {
   .stats {
     grid-template-columns: 1fr;
   }
-  .cards {
+  .cards,
+  .timeline-grid,
+  .activities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .prep-steps-grid,
+  .taboo-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .two-col,
   .food-grid,
+  .dishes-grid,
   .practice-grid,
-  .hongbao-box {
+  .hongbao-box,
+  .modern-balance,
+  .compare-highlights {
     grid-template-columns: 1fr;
   }
   .feature-img {
@@ -1701,9 +2288,68 @@ footer p {
   .container {
     padding: 40px 16px;
   }
-  .cards {
+  .cards,
+  .timeline-grid,
+  .prep-steps-grid,
+  .taboo-grid,
+  .activities-grid,
+  .dishes-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 14px;
+  }
+  .sub-block-head h3 {
+    font-size: 19px;
+  }
+  /* Ẩn bảng so sánh desktop trên mobile, thay bằng thẻ so sánh Việt - Trung trực quan */
+  .compare-desktop-wrap {
+    display: none !important;
+  }
+  .compare-mobile-list {
+    display: flex !important;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .cmp-mobile-card {
+    background: var(--white);
+    border: 1.5px solid #ead3b3;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(91, 50, 16, 0.05);
+  }
+  .cmp-mobile-head {
+    background: #7c1824;
+    color: #ffe7b2;
+    padding: 9px 14px;
+    font-size: 14.5px;
+    font-weight: 800;
+  }
+  .cmp-mobile-body {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .cmp-mobile-side {
+    background: #fffaf2;
+    border: 1px solid #f0e1cc;
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .cmp-mobile-side strong {
+    display: block;
+    font-size: 12.5px;
+    color: var(--red);
+    margin-bottom: 3px;
+  }
+  .cmp-mobile-side.vn-side {
+    background: #f9fcf7;
+    border-color: #d6e7d8;
+  }
+  .cmp-mobile-side.vn-side strong {
+    color: var(--green);
   }
   .card img {
     height: 190px;
@@ -1951,30 +2597,37 @@ footer p {
     align-items: stretch;
     gap: 10px;
   }
+  .game-meta-left {
+    justify-content: center;
+  }
   .game-round-badge {
     text-align: center;
   }
-  .game-header > div {
+  .game-round-tabs {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 6px;
     width: 100%;
   }
-  .game-header > div .tool-pill {
+  .game-round-tabs .tool-pill {
     text-align: center;
     justify-content: center;
     padding: 7px 6px;
     font-size: 12.5px;
   }
   .game-stage {
-    height: 280px;
+    aspect-ratio: 16 / 9;
+    min-height: 210px;
     border-radius: 14px;
   }
+  .game-tile::before {
+    inset: 4px;
+  }
   .game-tile-num {
-    font-size: 30px;
+    font-size: 26px;
   }
   .game-tile-lbl {
-    font-size: 11px;
+    font-size: 10.5px;
     padding: 0 4px;
     text-align: center;
     line-height: 1.25;
@@ -1986,11 +2639,17 @@ footer p {
     gap: 10px;
     padding: 12px 14px;
   }
+  .game-status-text {
+    min-width: 0;
+  }
   .game-actions-bar {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     width: 100%;
+  }
+  .game-actions-bar .guess-action {
+    grid-column: span 2;
   }
   .game-actions-bar .action {
     width: 100%;
@@ -2163,15 +2822,15 @@ footer p {
     height: 170px;
   }
   .game-stage {
-    height: 240px;
+    min-height: 195px;
   }
   .game-tile-num {
-    font-size: 26px;
+    font-size: 22px;
   }
   .game-tile-lbl {
-    font-size: 10px;
-    padding: 0 4px;
-    line-height: 1.2;
+    font-size: 9.5px;
+    padding: 0 3px;
+    line-height: 1.15;
   }
   .fc-stage {
     height: 310px;
@@ -2221,13 +2880,13 @@ footer p {
     font-size: 10.5px;
   }
   .game-stage {
-    height: 200px;
+    min-height: 175px;
   }
   .game-tile-num {
-    font-size: 22px;
+    font-size: 20px;
   }
   .game-tile-lbl {
-    font-size: 9px;
+    font-size: 8.5px;
   }
   .fc-stage {
     height: 290px;
